@@ -60,7 +60,7 @@ const RELATED_SEMANTICS_TO_FETCH: u32 = 5;
 /// Haiku 4.5 — Sonnet-class reasoning isn't needed to judge "are these
 /// two memories about the same thing." Save the cost for the work that
 /// actually benefits from it.
-const HAIKU_MODEL: &str = "claude-haiku-4-5-20251001";
+const HAIKU_MODEL: &str = "claude-haiku-5-5";
 
 // ──── Decision types (tool-use output) ──────────────────────────────────
 

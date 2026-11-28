@@ -33,7 +33,7 @@ use serde_json::{json, Value};
 use sha2::{Digest, Sha256};
 use worker::{D1Database, Env, Fetch, Headers, Method, Request, RequestInit, Result};
 
-const HAIKU_MODEL: &str = "claude-haiku-4-5-20251001";
+const HAIKU_MODEL: &str = "claude-haiku-5-5";
 
 /// Candidate threshold settled by the cluster-preview calibration (see header).
 pub const DEFAULT_THRESHOLD: f64 = 0.90;
