@@ -24,7 +24,7 @@ use serde::{Deserialize, Serialize};
 use serde_json::{json, Value};
 use worker::{D1Database, Env, Fetch, Headers, Method, Request, RequestInit, Result};
 
-const HAIKU_MODEL: &str = "claude-haiku-4-5-20251001";
+const HAIKU_MODEL: &str = "claude-haiku-5-5";
 
 /// How many candidate semantics (hybrid: vector + FTS, RRF-fused) to show the judge.
 const CANDIDATE_K: u32 = 8;

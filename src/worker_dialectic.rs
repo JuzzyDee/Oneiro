@@ -80,7 +80,7 @@ const MAX_TOKENS_SYNTHESIS: u32 = 2048;
 const MAX_DIALOGUE_ROUNDS: u32 = 2;
 
 /// Haiku 4.5 — same model REM uses, same OAuth path.
-const HAIKU_MODEL: &str = "claude-haiku-4-5-20251001";
+const HAIKU_MODEL: &str = "claude-haiku-5-5";
 
 // ──── Stage 1 decision types ────────────────────────────────────────────
 
